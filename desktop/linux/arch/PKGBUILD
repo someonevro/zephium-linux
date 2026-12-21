@@ -5,7 +5,7 @@
 # https://github.com/someonevro/zephium-linux/releases. Uses the system WebKitGTK,
 # whose web-process sandbox (bubblewrap + xdg-dbus-proxy) cannot run in an AppImage.
 pkgname=zephium-linux-bin
-pkgver=1.0.4
+pkgver=1.0.5
 _linuxrel=1
 pkgrel=1
 pkgdesc="Unofficial Linux build of Zephium, a fast, private browser on WebKitGTK"
@@ -20,7 +20,7 @@ provides=('zephium')
 conflicts=('zephium' 'zephium-bin')
 options=('!strip' '!debug')
 source=("$url/releases/download/v$pkgver-linux.$_linuxrel/app.zephium_${pkgver}_amd64.deb")
-sha256sums=('fe616a7241012cb2d611f227b53de1b96ab5fda2364962e2be866c92d9aa68fb')
+sha256sums=('239d74db90d0c763c176c65fccc3230efd329f7c1c3af35b0f63273367a5f9dc')
 
 package() {
   bsdtar -xf data.tar.gz -C "$pkgdir"
