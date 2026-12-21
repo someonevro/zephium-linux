@@ -59,7 +59,7 @@ Download from [Releases](../../releases/latest). You need WebKitGTK 4.1 and GTK 
 
 | Distro | Command |
 |---|---|
-| Arch / CachyOS / Manjaro | `sudo pacman -U zephium-bin-*.pkg.tar.zst` |
+| Arch / CachyOS / Manjaro | `sudo pacman -U zephium-linux-bin-*.pkg.tar.zst` |
 | Debian / Ubuntu / Mint | `sudo apt install ./app.zephium_*_amd64.deb` |
 | Fedora / openSUSE | `sudo dnf install ./app.zephium-*.x86_64.rpm` |
 
